@@ -45,18 +45,18 @@ sections:
         ### Scholarships
 
         <ul class="honors-scholarships">
-          <li><div class="honors-scholarship-row"><span><strong>National Scholarship</strong></span><span class="honors-rank">(1/90)</span></div></li>
-          <li><div class="honors-scholarship-row"><span><strong>SCUT First-Class Scholarship</strong></span><span class="honors-rank">(1/90)</span></div></li>
-          <li><div class="honors-scholarship-row"><span><strong>Huameng First-Class Scholarship</strong></span><span class="honors-rank">(1/90)</span></div></li>
-          <li><div class="honors-scholarship-row"><span><strong>Taihu Innovation Scholarship</strong></span><span class="honors-rank">(5/90)</span></div></li>
+          <li><div class="honors-scholarship-row"><span>National Scholarship</span><span class="honors-rank">(1/90)</span></div></li>
+          <li><div class="honors-scholarship-row"><span>SCUT First Class Scholarship</span><span class="honors-rank">(1/90)</span></div></li>
+          <li><div class="honors-scholarship-row"><span>Huameng First Class Scholarship</span><span class="honors-rank">(1/90)</span></div></li>
+          <li><div class="honors-scholarship-row"><span>Taihu Innovation Scholarship</span><span class="honors-rank">(5/90)</span></div></li>
         </ul>
 
         ### Competitions Awards
 
         <ul class="honors-competitions">
-          <li><strong>2025</strong> — First Prize, China Undergraduate Mathematical Contest in Modeling, in Guangdong</li>
-          <li><strong>2025</strong> — First Prize, Asia-Pacific Mathematical Contest in Modeling</li>
-          <li><strong>2024</strong> — First Prize, MathorCup Mathematical Modeling Competition, in Guangdong</li>
+          <li><div class="honors-competition-row"><span class="honors-competition-text">First Prize, China Undergraduate Mathematical Contest in Modeling, in Guangdong</span><span class="honors-year">2025</span></div></li>
+          <li><div class="honors-competition-row"><span class="honors-competition-text">First Prize, Asia-Pacific Mathematical Contest in Modeling</span><span class="honors-year">2025</span></div></li>
+          <li><div class="honors-competition-row"><span class="honors-competition-text">First Prize, MathorCup Mathematical Modeling Competition, in Guangdong</span><span class="honors-year">2024</span></div></li>
         </ul>
     design:
       columns: '1'

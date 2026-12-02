@@ -167,6 +167,9 @@ awards:
 
 ## About Me
 
-I am pursuing my PhD degree at Artificial Intelligence Institute, Department of Computer Science and Engineering, Shanghai Jiao Tong University. I am honored to be supervised by [**Prof. Wei Shen**](https://shenwei1231.github.io/).
+I am pursuing my PhD degree at Artificial Intelligence Institute,<br>
+Department of Computer Science and Engineering, Shanghai Jiao Tong University. I am honored to be supervised by [**Prof. Wei Shen**](https://shenwei1231.github.io/).
 
-My doctoral research aims to develop intelligent agents capable of understanding the physical world and making optimal decisions, focusing on (Ⅰ) **Physical Models** for understanding and predicting world dynamics, and (Ⅱ) **Reinforcement Learning-based Agents** for reasoning, planning, interaction, and optimal sequential decision-making.
+My doctoral research aims to develop intelligent agents capable of understanding the physical world and making optimal decisions, focusing on<br>
+(Ⅰ) **Physical Models** for understanding and predicting world dynamics,<br>
+(Ⅱ) **Reinforcement Learning** for reasoning, planning and decision-making.

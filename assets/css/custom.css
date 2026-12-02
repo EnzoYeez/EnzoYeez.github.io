@@ -7,38 +7,38 @@
   width: 100%;
 }
 
-#honors .honors-scholarship-row {
+#honors .honors-scholarship-row,
+#honors .honors-competition-row {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
   gap: 2rem;
   width: 100%;
   align-items: baseline;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
 }
 
-#honors .honors-rank {
+#honors .honors-rank,
+#honors .honors-year {
   min-width: 4.5rem;
   text-align: right;
   white-space: nowrap;
   font-variant-numeric: tabular-nums;
+  color: var(--tw-prose-captions);
+  font-weight: 400;
 }
 
-#honors .honors-competitions li {
-  white-space: nowrap;
-  font-size: clamp(0.95rem, 1.4vw, 1.125rem);
-}
-
-#honors .honors-competitions strong {
-  display: inline-block;
-  min-width: 3rem;
+#honors .honors-scholarship-row > span:first-child,
+#honors .honors-competition-text {
+  color: var(--tw-prose-bold);
+  font-weight: 400;
 }
 
 @media (max-width: 1023px) {
-  #honors .honors-competitions li {
-    white-space: normal;
-    font-size: 1rem;
-  }
-
-  #honors .honors-scholarship-row {
+  #honors .honors-scholarship-row,
+  #honors .honors-competition-row {
     gap: 1rem;
   }
 }
